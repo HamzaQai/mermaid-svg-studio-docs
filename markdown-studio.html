@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown Studio &amp; Importer for Confluence — Documentation, Privacy &amp; 24h Support SLA</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8f9;
+      --border: #dfe1e6;
+      --text: #172b4d;
+      --subtle: #44546f;
+      --brand: #0c66e4;
+      --green-bg: #dcfff1;
+      --green-fg: #1f845a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    header {
+      background: #091e42;
+      color: #ffffff;
+      padding: 36px 24px;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--green-bg);
+      color: var(--green-fg);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; color: #b6c2cf; font-size: 15px; }
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      position: sticky;
+      top: 0;
+    }
+    nav .wrap { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: var(--brand); text-decoration: none; font-weight: 600; font-size: 14px; }
+    main { padding: 32px 24px 64px; }
+    section { margin-bottom: 42px; scroll-margin-top: 60px; }
+    h2 { font-size: 20px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: var(--surface); }
+    code { background: var(--surface); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    footer { border-top: 1px solid var(--border); padding: 20px 24px; color: var(--subtle); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">Runs on Atlassian · Zero OAuth Scopes · Zero Data Egress</span>
+      <h1>Markdown Studio &amp; Importer for Confluence</h1>
+      <p>Official Documentation, Zero-Egress Security &amp; Privacy Policy, and 24-Hour Enterprise Support SLA — by Intelliacore Labs</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap">
+      <a href="#docs">1. Documentation</a>
+      <a href="#privacy">2. Privacy &amp; Zero-Egress Security</a>
+      <a href="#sla">3. Support &amp; 24h SLA</a>
+      <a href="#eula">4. Standard EULA</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="docs">
+      <h2>1. Quickstart &amp; Feature Documentation</h2>
+      <p>Insert the macro on any Confluence Cloud page by typing <code>/markdown</code> and selecting <strong>Markdown Studio &amp; Importer</strong>.</p>
+      <ul>
+        <li><strong>Live Split-View GFM Studio:</strong> Author GitHub-Flavored Markdown (tables, task checkboxes, strikethrough, autolinks) on the left and inspect real-time Confluence-native typography on the right.</li>
+        <li><strong>1-Click <code>.md</code> Import &amp; Drag-and-Drop:</strong> Drag any <code>.md</code>, <code>.markdown</code>, or <code>.txt</code> file onto the editor (or click <em>Import .md</em>) to normalize UTF-8/CRLF line endings and automatically extract YAML frontmatter titles.</li>
+        <li><strong>Collapsible Unified Syntax-Highlighted Code Blocks:</strong> Add <code>collapsible</code> or <code>collapsed</code> and <code>title="path/file.ts"</code> to any code fence for interactive folding, unified multi-language token highlighting, and 1-click Copy.</li>
+        <li><strong>GitHub Alerts, Auto <code>[TOC]</code>, KaTeX Math &amp; Inline Mermaid SVG:</strong> Supports <code>&gt; [!NOTE]</code>, <code>[!TIP]</code>, <code>[!IMPORTANT]</code>, <code>[!WARNING]</code>, <code>[!CAUTION]</code>, standalone <code>[TOC]</code> blocks, client-side KaTeX formulas (<code>$...$</code> / <code>$$...$$</code>), and fenced <code>```mermaid</code> vector diagrams.</li>
+        <li><strong>Smooth Frame Resize &amp; Dark Mode:</strong> Drag the bottom frame handle (<code>240px–1600px</code>) and switch seamlessly between Confluence Light and Dark themes.</li>
+      </ul>
+    </section>
+
+    <section id="privacy">
+      <h2>2. Privacy Policy &amp; Zero-Egress Security Architecture</h2>
+      <p><strong>Effective Date:</strong> December 13, 2026 · <strong>Publisher:</strong> Intelliacore Labs</p>
+      <table>
+        <thead>
+          <tr><th>Security Control</th><th>Verified Technical Posture</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Data Storage &amp; Residency</strong></td><td><strong>100% Inside Confluence Cloud.</strong> Markdown text and display preferences are stored solely inside Confluence's native macro configuration payload, automatically inheriting your organization's Confluence Data Residency, backups, and permissions.</td></tr>
+          <tr><td><strong>External Network Egress</strong></td><td><strong>Strict Zero (0 bytes).</strong> No external servers, no third-party APIs, no analytics beacons, and no external CDN scripts or fonts.</td></tr>
+          <tr><td><strong>Atlassian OAuth Scopes</strong></td><td><strong>None (0 scopes).</strong> The app declares zero Confluence REST API read/write scopes in <code>manifest.yml</code>.</td></tr>
+          <tr><td><strong>XSS &amp; Beacon Protection</strong></td><td><strong>DOMPurify Allowlist + External Image Shield.</strong> Raw HTML is sanitized via a strict allowlist; external <code>https://</code> image URLs render as shielded link cards so third-party tracking pixels cannot fire automatically.</td></tr>
+          <tr><td><strong>Personal Data (PII)</strong></td><td><strong>None collected or processed</strong> by Intelliacore Labs.</td></tr>
+        </tbody>
+      </table>
+      <p>Security inquiries: <a href="mailto:hamza.qaissi@gmail.com">hamza.qaissi@gmail.com</a></p>
+    </section>
+
+    <section id="sla">
+      <h2>3. Support Channels &amp; 24-Hour Business SLA</h2>
+      <ul>
+        <li><strong>Issue Tracker:</strong> <a href="https://github.com/HamzaQai/mermaid-svg-studio-docs/issues">github.com/HamzaQai/mermaid-svg-studio-docs/issues</a></li>
+        <li><strong>Direct Support Email:</strong> <a href="mailto:hamza.qaissi@gmail.com">hamza.qaissi@gmail.com</a></li>
+        <li><strong>Support Hours:</strong> Monday – Friday, 09:00 – 18:00 CET (Europe/Paris)</li>
+        <li><strong>First Response SLA:</strong> Within <strong>24 business hours</strong> (within 8 business hours for critical severity incidents).</li>
+      </ul>
+    </section>
+
+    <section id="eula">
+      <h2>4. End-User License Agreement (EULA)</h2>
+      <p>Licensed under the <strong>Atlassian Marketplace Standard EULA (Bonterms Cloud Terms)</strong>. Subscriptions, 30-day free evaluations, and free tiers (&le; 10 users) are billed and managed directly via Atlassian Marketplace.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Intelliacore Labs · Native Zero-Egress Atlassian Forge Engineering Tools.</div>
+  </footer>
+</body>
+</html>
