@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mermaid SVG Diagram Studio for Confluence — Documentation, Privacy & Support SLA</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8f9;
+      --border: #dcdfe4;
+      --text: #172b4d;
+      --muted: #44546f;
+      --accent: #0c66e4;
+      --ok-bg: #dcfff1;
+      --ok-fg: #1f845a;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 4px;
+      background: var(--ok-bg);
+      color: var(--ok-fg);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 36px 0 12px;
+      font-size: 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+    }
+    nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+    }
+    th { background: var(--surface); }
+    code {
+      font-family: var(--mono);
+      font-size: 13px;
+      background: var(--surface);
+      padding: 2px 5px;
+      border-radius: 3px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Runs on Atlassian · Zero Scopes · Zero Data Egress</span>
+      <h1>Mermaid SVG Diagram Studio for Confluence</h1>
+      <p style="margin: 0; color: var(--muted);">
+        Official Documentation, Privacy Policy, Data Security Architecture &amp; Support SLA.
+      </p>
+      <nav aria-label="Section navigation">
+        <a href="#docs">1. Quickstart &amp; PlantUML Migration</a>
+        <a href="#privacy">2. Privacy &amp; Zero-Egress Policy</a>
+        <a href="#sla">3. Enterprise Support &amp; SLA</a>
+        <a href="#eula">4. End-User License Terms</a>
+      </nav>
+    </header>
+
+    <section id="docs">
+      <h2 style="border-top: none; padding-top: 0; margin-top: 0;">1. Documentation &amp; Quickstart Guide</h2>
+      <p>
+        <strong>Mermaid SVG Diagram Studio</strong> renders native vector SVG diagrams inside Confluence Cloud pages using a 100% client-side Atlassian Forge Custom UI architecture—writing zero PNG attachments to your pages.
+      </p>
+      <div class="card">
+        <strong>Inserting &amp; Editing a Diagram</strong>
+        <ol style="margin: 8px 0 0; padding-left: 20px;">
+          <li>Type <code>/mermaid</code> inside any Confluence Cloud page and select <strong>Mermaid SVG Diagram Studio</strong>.</li>
+          <li>Pick one of the 5 engineering templates (<em>Architecture, Sequence, Flowchart, ER Schema, Gantt</em>) or write Mermaid syntax directly in the left pane while previewing the live vector SVG on the right.</li>
+          <li>Migrating from PlantUML? Click <strong>Import PlantUML</strong>, paste your <code>@startuml ... @enduml</code> definition, review any flagged <code>!include</code> or <code>skinparam</code> lines, and click <strong>Apply Converted Mermaid</strong>.</li>
+          <li>Drag the bottom resize bar (<code>220 px – 1400 px</code>) to set the exact macro frame height, then click <strong>Save Diagram</strong> (or press <code>Ctrl/Cmd + S</code>).</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>2. Privacy Policy &amp; Zero-Egress Security Architecture</h2>
+      <p><strong>Effective Date:</strong> December 13, 2026</p>
+      <ul>
+        <li><strong>Zero External Data Transmission (Zero Egress):</strong> All Mermaid parsing, SVG sanitization, PlantUML conversion, and SVG/PNG exports execute 100% locally inside the end user's web browser within Atlassian Forge's sandboxed iframe. Zero diagram source code, page content, or metadata is ever sent to vendor servers or third-party APIs.</li>
+        <li><strong>Zero Atlassian OAuth Scopes:</strong> The app requests zero Confluence REST API scopes (<code>permissions.scopes: []</code>). It cannot read spaces, browse pages, inspect user profiles, or create/modify page attachments.</li>
+        <li><strong>Zero PII Collected:</strong> We do not collect, log, process, or store Personally Identifiable Information (PII), IP addresses, cookies, or behavioral telemetry.</li>
+        <li><strong>Native Data Residency &amp; Backups:</strong> Diagram source and display settings are stored exclusively in Confluence's native macro configuration payload on the host page, automatically inheriting your Atlassian Cloud realm's data residency, encryption at rest/in transit, and backup policies.</li>
+        <li><strong>Subprocessors:</strong> None outside Atlassian Cloud / Atlassian Forge infrastructure.</li>
+      </ul>
+    </section>
+
+    <section id="sla">
+      <h2>3. Support Policy &amp; Service Level Agreement (SLA)</h2>
+      <p>
+        Support is included for all active commercial subscriptions and 30-day evaluation trials.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Severity Level</th>
+            <th>Definition</th>
+            <th>First Response SLA</th>
+            <th>Target Resolution / Workaround</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>L1 — Critical</strong></td>
+            <td>Macro fails to render or save across a production Confluence site</td>
+            <td><strong>&le; 8 business hours</strong></td>
+            <td>&le; 24 business hours</td>
+          </tr>
+          <tr>
+            <td><strong>L2 — High</strong></td>
+            <td>Specific diagram syntax, export, or PlantUML conversion regression</td>
+            <td><strong>&le; 24 business hours</strong></td>
+            <td>&le; 3 business days</td>
+          </tr>
+          <tr>
+            <td><strong>L3 — General</strong></td>
+            <td>Usage questions, billing inquiries, or feature requests</td>
+            <td><strong>&le; 24 business hours</strong></td>
+            <td>&le; 5 business days</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>Business Hours:</strong> Monday – Friday, 09:00 – 18:00 CET (excluding public holidays).<br />
+        <strong>Support Portal &amp; Issue Tracker:</strong>
+        <a href="https://github.com/HamzaQai/mermaid-svg-studio-docs/issues/new" rel="noopener noreferrer">
+          Submit a Support Ticket (L1 / L2 / L3 SLA Tracked)
+        </a>
+      </p>
+    </section>
+
+    <section id="eula">
+      <h2>4. End-User License Terms</h2>
+      <p>
+        Commercial subscriptions and free 30-day trials are governed by the
+        <strong>Atlassian Marketplace Standard End User License Agreement (Standard EULA)</strong>, with billing, invoicing, and applicable tax/VAT handled directly by Atlassian.
+      </p>
+    </section>
+
+    <footer>
+      Mermaid SVG Diagram Studio for Confluence · Built natively on Atlassian Forge · Zero Data Egress.
+    </footer>
+  </div>
+</body>
+</html>
